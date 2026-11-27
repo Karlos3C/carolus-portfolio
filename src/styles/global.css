@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+    --font-display: 'Syne', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --color-background: #070908;
+    --color-background-secondary: #0B0E0C;
+
+    --color-surface: #101412;
+    --color-surface-elevated: #141A17;
+
+    --color-foreground: #F2F4F3;
+    --color-muted: #8E9992;
+
+    --color-border: rgba(255, 255, 255, 0.08);
+    --color-border-subtle: rgba(255, 255, 255, 0.05);
+    --color-border-medium: rgba(255, 255, 255, 0.15);
+    --color-border-strong: rgba(255, 255, 255, 0.25);
+
+    --color-primary: #00F59B;
+    --color-primary-hover: #22FBB0;
+
+    --color-emerald-light: #6EE7B7;
+    --color-emerald: #34D399;
+    --color-emerald-dark: #10B981;
+
+    --color-glow: rgba(0, 245, 155, 0.15);
+}
+
+@layer base {
+    html {
+        font-family: var(--font-sans);
+        background: var(--color-background);
+        color: var(--color-foreground);
+    }
+
+    body {
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: var(--font-display);
+    }
+
+    code,
+    pre {
+        font-family: var(--font-mono);
+    }
+}
+
+/* Custom utilities */
+@utility emerald-glow {
+    box-shadow: 0 0 30px var(--color-glow);
+}
+
+@utility emerald-glow-strong {
+    box-shadow:
+        0 0 20px rgba(0, 245, 155, 0.20),
+        0 0 60px rgba(0, 245, 155, 0.10);
+}
